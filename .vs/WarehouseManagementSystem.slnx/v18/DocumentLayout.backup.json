@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\controllers\\inboundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\controllers\\inboundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\dtos\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\dtos\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\dtos\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\dtos\\itemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\warehousemanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\warehousemanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|c:\\users\\harshit kulkarni\\source\\repos\\warehousemanagementsystem\\warehousemanagementsystem\\migrations\\20251212093347_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA1012C4-BFB8-1F18-5D03-3A8E08D0BF17}|WarehouseManagementSystem\\WarehouseManagementSystem.csproj|solutionrelative:warehousemanagementsystem\\migrations\\20251212093347_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InboundController.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\InboundController.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Controllers\\InboundController.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\InboundController.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Controllers\\InboundController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T10:24:27.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Controllers\\LocationController.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAIwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:01:16.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WarehouseManagementSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T11:41:13.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Controllers\\ItemsController.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T11:04:35.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251212093347_first.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Migrations\\20251212093347_first.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Migrations\\20251212093347_first.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Migrations\\20251212093347_first.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Migrations\\20251212093347_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:33:47.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\DTOs\\LocationDto.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\DTOs\\LocationDto.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\DTOs\\LocationDto.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\DTOs\\LocationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:29:59.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\DTOs\\ItemDto.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\DTOs\\ItemDto.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\DTOs\\ItemDto.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\DTOs\\ItemDto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:27:49.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Models\\Location.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Models\\Location.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Models\\Location.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Models\\Location.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswC8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:14:38.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Models\\Item.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Models\\Item.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:14:14.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Program.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwCEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:08:29.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\appsettings.json",
+              "RelativeToolTip": "WarehouseManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T08:37:55.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WarehouseManagementSystem\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:01:33.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WarehouseManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem.csproj",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\WarehouseManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem.csproj",
+              "RelativeToolTip": "WarehouseManagementSystem\\WarehouseManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T09:00:44.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WarehouseManagementSystem\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Harshit Kulkarni\\source\\repos\\WarehouseManagementSystem\\WarehouseManagementSystem\\appsettings.Development.json",
+              "RelativeToolTip": "WarehouseManagementSystem\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T08:59:37.215Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
